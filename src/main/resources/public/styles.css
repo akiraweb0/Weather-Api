@@ -1,0 +1,148 @@
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f3f, #2f2f7f); /* Gradiente oscuro */
+    background-attachment: fixed; /* Fija el fondo para que no se desplace */
+    background-size: cover; /* Asegura que el fondo cubra toda la página */
+    color: #fff;
+    min-height: 100vh; /* Asegura que el body tenga al menos la altura de la ventana */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Resto del código CSS... */
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            text-align: center;
+            font-size: 1.5rem;
+            color: #1e1e4f; /* Azul oscuro */
+        }
+
+        .card-body {
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        .temperature {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #1e1e4f; /* Azul oscuro */
+        }
+
+        .condition {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        .degree-fahrenheit {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .city-country {
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .date-time {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        .tooltip-inner {
+            background-color: #1e1e4f;
+            color: #fff;
+        }
+
+        .tooltip-arrow {
+            border-top-color: #1e1e4f;
+        }
+ /* Modal con fondo traslúcido */
+        .modal-content {
+            background: rgba(255, 255, 255, 0.3); /* Fondo blanco semi-transparente */
+            border-radius: 15px; /* Bordes redondeados */
+            backdrop-filter: blur(10px); /* Efecto de desenfoque en el fondo */
+            border: none; /* Eliminar el borde predeterminado */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Sombra suave */
+        }
+
+        .modal-header {
+            border-bottom: none; /* Eliminar borde inferior del modal */
+            color: #fff; /* Color de texto blanco */
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        .btn-close {
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            padding: 0.5rem;
+        }
+
+        .modal-body {
+            color: #fff; /* Texto blanco */
+        }
+
+        /* Fondo del botón con color primario */
+        .btn-primary {
+            border-color: #1e1e4f;
+        }
+
+        .btn-primary:hover {
+            background-color: #333;
+            border-color: #333;
+        }
+
+        /* Fondo y bordes del formulario */
+        .form-control {
+            background: rgba(255, 255, 255, 0.8); /* Fondo semi-transparente */
+            color: #333;
+            border-radius: 10px; /* Bordes redondeados */
+        }
+
+        .input-group-text {
+            background: rgba(255, 255, 255, 0.6);
+            color: #333;
+            border-radius: 10px;
+        }
+
+        /* Efecto de desplazamiento */
+        .modal-content,
+        .modal-body {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Animación de aparición */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Estilo del tooltip */
+        .tooltip-inner {
+            background-color: #1e1e4f; /* Azul oscuro */
+            color: #fff;
+        }
+
+        .tooltip-arrow {
+            border-top-color: #1e1e4f; /* Azul oscuro */
+        }
